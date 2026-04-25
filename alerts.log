@@ -1,0 +1,37 @@
+============================================================
+   SSH BRUTE FORCE DETECTION REPORT
+   Generated: 2026-04-25 14:41:45
+============================================================
+
+🚨 ALERT [CRITICAL]
+   IP Address      : 192.168.1.105
+   Failed Attempts : 59
+   Successful Login: YES ⚠️
+   First Attempt   : Apr 25 12:42:09
+   Last Attempt    : Apr 25 13:30:09
+   Targeted Users  : root, user1, admin, ubuntu
+------------------------------------------------------------
+🚨 ALERT [CRITICAL]
+   IP Address      : 45.33.32.156
+   Failed Attempts : 57
+   Successful Login: YES ⚠️
+   First Attempt   : Apr 25 12:41:59
+   Last Attempt    : Apr 25 13:30:29
+   Targeted Users  : user1, admin, ubuntu, root
+------------------------------------------------------------
+🚨 ALERT [CRITICAL]
+   IP Address      : 10.0.0.22
+   Failed Attempts : 51
+   Successful Login: YES ⚠️
+   First Attempt   : Apr 25 12:41:39
+   Last Attempt    : Apr 25 13:31:09
+   Targeted Users  : user1, admin, ubuntu, root
+------------------------------------------------------------
+🚨 ALERT [CRITICAL]
+   IP Address      : 192.168.1.10
+   Failed Attempts : 7
+   Successful Login: YES ⚠️
+   First Attempt   : Apr 25 12:54:49
+   Last Attempt    : Apr 25 13:20:29
+   Targeted Users  : user1, admin, root
+------------------------------------------------------------

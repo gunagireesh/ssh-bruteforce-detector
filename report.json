@@ -1,0 +1,57 @@
+[
+    {
+        "ip": "192.168.1.105",
+        "failed_attempts": 59,
+        "successful_login": true,
+        "severity": "CRITICAL",
+        "first_attempt": "Apr 25 12:42:09",
+        "last_attempt": "Apr 25 13:30:09",
+        "targeted_users": [
+            "root",
+            "user1",
+            "admin",
+            "ubuntu"
+        ]
+    },
+    {
+        "ip": "45.33.32.156",
+        "failed_attempts": 57,
+        "successful_login": true,
+        "severity": "CRITICAL",
+        "first_attempt": "Apr 25 12:41:59",
+        "last_attempt": "Apr 25 13:30:29",
+        "targeted_users": [
+            "user1",
+            "admin",
+            "ubuntu",
+            "root"
+        ]
+    },
+    {
+        "ip": "10.0.0.22",
+        "failed_attempts": 51,
+        "successful_login": true,
+        "severity": "CRITICAL",
+        "first_attempt": "Apr 25 12:41:39",
+        "last_attempt": "Apr 25 13:31:09",
+        "targeted_users": [
+            "user1",
+            "admin",
+            "ubuntu",
+            "root"
+        ]
+    },
+    {
+        "ip": "192.168.1.10",
+        "failed_attempts": 7,
+        "successful_login": true,
+        "severity": "CRITICAL",
+        "first_attempt": "Apr 25 12:54:49",
+        "last_attempt": "Apr 25 13:20:29",
+        "targeted_users": [
+            "user1",
+            "admin",
+            "root"
+        ]
+    }
+]
